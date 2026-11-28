@@ -17,3 +17,4 @@ function validate_length(string $v, int $min, int $max): bool
     $len = mb_strlen($v);
     return $len >= $min && $len <= $max;
 }
+
