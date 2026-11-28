@@ -69,6 +69,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       <span style="color:red"><?php echo htmlspecialchars($errors["message"]); ?></span>
     <?php } ?>
     <br>
+      
 
     <button type="submit">Send</button>
   </form>
